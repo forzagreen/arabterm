@@ -17,6 +17,16 @@ Wikidata labels and stops. Run it again with the names:
     python3 arabterm/scripts/sync_domains.py --apply \\
         --domain Q25261 meteorology "أرصاد جوية" "Meteorology" "Météorologie"
 
+Or, when the value is not to become a domain (Wikidata keeps it, arabterm does
+not show it), put it on the ignore list, ignored_domains.json next to this
+script:
+
+    python3 arabterm/scripts/sync_domains.py --ignore Q81844856 forestry "why"
+
+An ignored value is dropped from every dictionary's P921 before the comparison;
+a dictionary left with none is treated as one without P921. The review app
+(ocr-dicts, reviewapp/domains.py) reads the same list.
+
 Unlike validate_db.py this script needs the network, so it is run by hand
 (after adding a dictionary, or after editing P921 on Wikidata) and never in CI.
 It uses only the standard library.
@@ -42,6 +52,8 @@ API = "https://www.wikidata.org/w/api.php"
 # Wikimedia asks every client to say what it is and where it comes from.
 USER_AGENT = "arabterm-sync-domains/1.0 (https://github.com/forzagreen/arabterm)"
 MAIN_SUBJECT = "P921"
+# P921 values that are never domains here, though Wikidata keeps them
+IGNORED = Path(__file__).resolve().parent / "ignored_domains.json"
 BATCH = 50  # wbgetentities takes at most 50 ids per request
 QID_RE = re.compile(r"Q[1-9]\d*")
 SLUG_RE = re.compile(r"[a-z][a-z0-9_]*")
@@ -83,6 +95,30 @@ def main_subjects(entity: dict) -> list[str]:
     return list(dict.fromkeys(values))
 
 
+def load_ignored() -> dict[str, dict[str, str]]:
+    """The P921 values that are never domains, by QID."""
+    if not IGNORED.is_file():
+        return {}
+    rows = json.loads(IGNORED.read_text(encoding="utf-8"))
+    return {row["qid"]: row for row in rows}
+
+
+def add_ignored(qid: str, name: str, note: str) -> int:
+    if not QID_RE.fullmatch(qid):
+        sys.exit(f"--ignore: {qid!r} is not a QID")
+    ignored = load_ignored()
+    if qid in ignored:
+        print(f"{qid} is already ignored")
+        return 0
+    ignored[qid] = {"qid": qid, "label": name, "note": note}
+    rows = sorted(ignored.values(), key=lambda row: int(row["qid"][1:]))
+    IGNORED.write_text(
+        json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
+    )
+    print(f"{qid} ({name}) added to {IGNORED.name}")
+    return 0
+
+
 def label(entity: dict, lang: str) -> str:
     return entity.get("labels", {}).get(lang, {}).get("value", "")
 
@@ -119,7 +155,15 @@ def main() -> int:
         metavar=("QID", "NAME_TECH", "ARABIC", "ENGLISH", "FRENCH"),
         help="names of a P921 value that is not in the `domain` table yet",
     )
+    parser.add_argument(
+        "--ignore",
+        nargs=3,
+        metavar=("QID", "LABEL", "NOTE"),
+        help="put a P921 value on the ignore list (ignored_domains.json), then stop",
+    )
     args = parser.parse_args()
+    if args.ignore:
+        return add_ignored(*args.ignore)
     new_domains = parse_new_domains(args.domain)
 
     if not args.db.is_file():
@@ -171,10 +215,15 @@ def sync(
         print(f"Could not read Wikidata: {error}")
         return 1
 
+    ignored = load_ignored()
+    for qid in new_domains:
+        if qid in ignored:
+            sys.exit(f"--domain: {qid} is in {IGNORED.name}: take it out first")
     subjects: dict[int, list[str]] = {}
     no_subject: list[str] = []
     for dict_id, slug, qid in dictionaries:
         values = main_subjects(items.get(qid, {})) if qid else []
+        values = [value for value in values if value not in ignored]
         if values:
             subjects[dict_id] = values
         else:
@@ -201,7 +250,9 @@ def sync(
             )
         print(
             "Give each one a slug and short display names, then run again:\n"
-            '  --domain QID name_tech "الاسم" "English name" "Nom français"'
+            '  --domain QID name_tech "الاسم" "English name" "Nom français"\n'
+            "or, if it is not to be a domain, ignore it:\n"
+            '  --ignore QID label "why"'
         )
         return 1
     unused_specs = sorted(set(new_domains) - used)
