@@ -10,10 +10,10 @@ const base = import.meta.env.BASE_URL;
 ---
 <BaseLayout title="arabterm">
   <section class="hero">
-    <h1>قاموس المصطلحات التقنية</h1>
+    <h1>مدونة المصطلح</h1>
     <p class="lead">
-      مجموعة منسّقة من القواميس العربية / الإنجليزية / الفرنسية، تضمّ
-      <strong>{all.length}</strong> قاموساً و
+      مجموعة منسّقة من المعاجم العربية / الإنجليزية / الفرنسية، تضمّ
+      <strong>{all.length}</strong> معجماً و
       <strong>{totalTerms}</strong> مصطلحاً.
     </p>
   </section>
@@ -33,7 +33,7 @@ const base = import.meta.env.BASE_URL;
   </div>
 
   <p class="muted small">
-    مرتّبة حسب الأحدث إضافةً. انقر على ترويسة العمود لإعادة الترتيب، أو على مجالٍ لعرض قواميسه وحدها.
+    مرتّبة حسب الأحدث إضافةً. انقر على ترويسة العمود لإعادة الترتيب، أو على مجالٍ لعرض معاجمه وحدها.
   </p>
   <DictionaryTable dictionaries={all} domains={domains} base={base} />
 </BaseLayout>

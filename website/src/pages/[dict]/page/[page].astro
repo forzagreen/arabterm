@@ -31,7 +31,7 @@ const terms = getTermsPage(dict.name_tech, page, PER_PAGE);
 const guide = getPageGuides(dict);
 const detailBase = `${base}${dict.name_tech}/`;
 const startIndex = (page - 1) * PER_PAGE + 1;
-const description = `قاموس ${dict.name_arabic} — الصفحة ${page} من ${total}.`;
+const description = `معجم ${dict.name_arabic} — الصفحة ${page} من ${total}.`;
 ---
 <BaseLayout title={`${dict.name_arabic} (صفحة ${page})`} description={description}>
   <p class="small muted">

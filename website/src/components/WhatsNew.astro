@@ -92,7 +92,7 @@ const data = {
     ))}
 
     <p class="wn-foot">
-      القواميس المضافة مؤخرًا تجدها في أعلى <a href={base}>الصفحة الرئيسية</a>.
+      المعاجم المضافة مؤخرًا تجدها في أعلى <a href={base}>الصفحة الرئيسية</a>.
     </p>
   </div>
 </div>
@@ -146,10 +146,10 @@ const data = {
 
     // Arabic count agreement for the heading of the dictionaries block.
     const addedLabel = (n: number) => {
-      if (n === 1) return 'أُضيف قاموس جديد';
-      if (n === 2) return 'أُضيف قاموسان جديدان';
-      if (n <= 10) return `أُضيفت ${n} قواميس جديدة`;
-      return `أُضيف ${n} قاموسًا جديدًا`;
+      if (n === 1) return 'أُضيف معجم جديد';
+      if (n === 2) return 'أُضيف معجمان جديدان';
+      if (n <= 10) return `أُضيفت ${n} معاجم جديدة`;
+      return `أُضيف ${n} معجمًا جديدًا`;
     };
 
     const seen = readSeen();
@@ -175,7 +175,7 @@ const data = {
         const li = document.createElement('li');
         const a = document.createElement('a');
         a.href = base;
-        a.textContent = `و${more} ${more <= 10 ? 'قواميس أخرى' : 'قاموسًا آخر'}…`;
+        a.textContent = `و${more} ${more <= 10 ? 'معاجم أخرى' : 'معجمًا آخر'}…`;
         li.appendChild(a);
         ul.appendChild(li);
       }
