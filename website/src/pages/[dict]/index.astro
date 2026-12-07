@@ -52,7 +52,7 @@ if (props.kind === 'redirect') {
   guide = total > 1 ? getPageGuides(dict) : null;
   detailBase = `${base}${dict.name_tech}/`;
   wikidataUrl = dict.wikidata_id ? `https://www.wikidata.org/wiki/${dict.wikidata_id}` : null;
-  description = `قاموس ${dict.name_arabic} — ${dict.term_count} مصطلحاً.`;
+  description = `معجم ${dict.name_arabic} — ${dict.term_count} مصطلحاً.`;
 }
 ---
 {props.kind === 'redirect' ? (
@@ -94,7 +94,7 @@ if (props.kind === 'redirect') {
           <dt>الحقول الدلالية</dt>
           <dd class="tags">
             {dict!.domains.map((d) => (
-              <a class="tag" href={`${base}?domain=${d.name_tech}`} title={`قواميس مجال «${d.name_arabic}»`}>
+              <a class="tag" href={`${base}?domain=${d.name_tech}`} title={`معاجم مجال «${d.name_arabic}»`}>
                 {d.name_arabic}
               </a>
             ))}
@@ -126,7 +126,7 @@ if (props.kind === 'redirect') {
           <circle cx="11" cy="11" r="8" />
           <path d="m21 21-4.3-4.3" />
         </svg>
-        ابحث في جميع القواميس
+        ابحث في جميع المعاجم
       </a>
     </div>
 

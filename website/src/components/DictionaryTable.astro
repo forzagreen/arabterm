@@ -20,7 +20,7 @@ const { dictionaries, domains, base } = Astro.props;
       <option value={d.name_tech}>{d.name_arabic} ({d.dict_count})</option>
     ))}
   </select>
-  <button type="button" class="domain-reset" id="domain-reset" hidden>عرض كلّ القواميس</button>
+  <button type="button" class="domain-reset" id="domain-reset" hidden>عرض كلّ المعاجم</button>
   <span class="muted small" id="domain-count" role="status"></span>
 </div>
 
@@ -31,7 +31,7 @@ const { dictionaries, domains, base } = Astro.props;
   <thead>
     <tr>
       <th data-sort="ar" data-type="text" aria-sort="none">
-        <button type="button" class="sort-btn">القاموس<span class="sort-ind" aria-hidden="true"></span></button>
+        <button type="button" class="sort-btn">المعجم<span class="sort-ind" aria-hidden="true"></span></button>
       </th>
       <th data-sort="domain" data-type="text" aria-sort="none">
         <button type="button" class="sort-btn">المجال<span class="sort-ind" aria-hidden="true"></span></button>
@@ -64,7 +64,7 @@ const { dictionaries, domains, base } = Astro.props;
           <span class="tags">
             {d.domains.map((x) => (
               <button type="button" class="tag" data-domain={x.name_tech} aria-pressed="false"
-                title={`قواميس مجال «${x.name_arabic}»`}>{x.name_arabic}</button>
+                title={`معاجم مجال «${x.name_arabic}»`}>{x.name_arabic}</button>
             ))}
           </span>
         </td>
@@ -105,9 +105,9 @@ const { dictionaries, domains, base } = Astro.props;
 
     // Arabic count agreement: 2 = dual, 3 to 10 = plural, else singular.
     function countLabel(n: number): string {
-      if (n === 1) return 'قاموس واحد';
-      if (n === 2) return 'قاموسان';
-      return n <= 10 ? `${n} قواميس` : `${n} قاموسًا`;
+      if (n === 1) return 'معجم واحد';
+      if (n === 2) return 'معجمان';
+      return n <= 10 ? `${n} معاجم` : `${n} معجمًا`;
     }
 
     // Rows are taken out of the table rather than hidden, so that the
