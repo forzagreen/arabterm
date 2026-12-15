@@ -1,5 +1,10 @@
 [
  {
+  "qid": "Q55758901",
+  "label": "dictionary of the Arabic language",
+  "note": "P921 of bilingual dictionaries with Arabic on one side (Q112315598 Al-Mawrid Al-Hadeeth, Q130342667 Damascus idioms): every arabterm dictionary has Arabic, so it says nothing as a domain"
+ },
+ {
   "qid": "Q81844856",
   "label": "forestry",
   "note": "P921 of Q130361102 (Shihabi forestry vocabulary): its domain is biology"
