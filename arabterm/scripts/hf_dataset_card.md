@@ -30,13 +30,13 @@ configs:
 
 <div dir="rtl">
 
-**معاجم المصطلحات العربية**: $n_terms مصطلحًا من $n_dictionaries معجمًا بالعربية والإنجليزية والفرنسية، جُمعت من معاجم المنظمة العربية للتربية والثقافة والعلوم (الألكسو) وموقع arabterm.org ومجمع الملك سلمان العالمي للغة العربية ومجمع اللغة العربية بدمشق ومكتبة لبنان ناشرون وغيرها. هذه هي قاعدة البيانات التي يعتمد عليها [مسرد الويكي](https://wikitermbase.toolforge.org/)، أداة توحيد المصطلحات في ويكيبيديا العربية.
+**معاجم المصطلحات العربية**: $n_terms مصطلحًا من $n_dictionaries معجمًا بالعربية والإنجليزية والفرنسية، جُمعت من معاجم المنظمة العربية للتربية والثقافة والعلوم (الألكسو) وموقع arabterm.org ومجمع الملك سلمان العالمي للغة العربية ومجمع اللغة العربية بدمشق ومكتبة لبنان ناشرون وغيرها. هذه هي قاعدة البيانات التي يعتمد عليها [البستاني: مدونة المصطلح العربي](https://wikitermbase.toolforge.org/)، وأداته في ويكيبيديا العربية «مسرد الويكي» لتوحيد المصطلحات.
 
 </div>
 
 **$n_terms terms** from **$n_dictionaries dictionaries**, each giving the Arabic term with its English and/or French equivalent, often a description, and for paper dictionaries the printed page number, so that every entry can be cited and checked against the scan. The dictionaries come from ALECSO (the Arab League Educational, Cultural and Scientific Organization), [arabterm.org](https://www.arabterm.org/), the King Salman Global Academy for Arabic Language (KSAA), the Arabic Language Academy of Damascus, Librairie du Liban and other publishers; each one is a Wikidata item.
 
-This is the data behind [Wikitermbase](https://wikitermbase.toolforge.org/) (مسرد الويكي), the terminology search tool of Arabic Wikipedia, and is maintained on GitHub at [forzagreen/arabterm](https://github.com/forzagreen/arabterm), where every dictionary is also browsable at <https://forzagreen.github.io/arabterm/>.
+This is the data behind [البستاني (Al-Bustani)](https://wikitermbase.toolforge.org/), the Arabic terminology search site, and its Arabic Wikipedia gadget مسرد الويكي, and is maintained on GitHub at [forzagreen/arabterm](https://github.com/forzagreen/arabterm), where every dictionary is also browsable at <https://forzagreen.github.io/arabterm/>.
 
 ## Loading
 
