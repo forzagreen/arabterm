@@ -56,7 +56,7 @@
     {
       title: 'المستوى المعجمي',
       tools: [
-        { id: 'wikitermbase', name: 'مسرد الويكي', latin: 'wikitermbase', tag: 'بحث في المعاجم المصطلحية', url: 'https://wikitermbase.toolforge.org/' },
+        { id: 'wikitermbase', name: 'البستاني', latin: 'bustani', tag: 'مدونة المصطلح العربي', url: 'https://wikitermbase.toolforge.org/' },
         { id: 'gen-ar', name: 'توليد الكلمات العربية', latin: 'gen-ar', tag: 'اقتراح ألفاظ لمصطلح', url: 'https://genar.waeltellat.com/' },
         { id: 'arabterm', name: 'قاعدة معطيات المعاجم', latin: 'arabterm', tag: 'الملفات المصدرية للمداخل المعجمية', url: 'https://forzagreen.github.io/arabterm/' },
         { id: 'ocr-dicts', name: 'مراجعة المعاجم', latin: 'ocr-dicts', tag: 'تدقيق المعاجم المقروءة آلياً', url: 'https://review.waeltellat.com/' },
