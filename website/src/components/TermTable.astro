@@ -26,7 +26,7 @@ const { terms, startIndex, cols, scan } = Astro.props;
     </thead>
     <tbody>
       {terms.map((t, i) => {
-        const pageUrl = scanPageUrl(scan, t.page);
+        const pageUrl = scanPageUrl(scan, t);
         return (
           <tr>
             <td class="id">{startIndex + i}</td>

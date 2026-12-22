@@ -162,16 +162,23 @@ function toDictionary(row: DictionaryRow): Dictionary {
   };
 }
 
+const ARCHIVE_PAGE_URL = /^https:\/\/archive\.org\/details\/.+\/page\/n\d+(\/|$)/;
+
 /**
  * The page of the dictionary's archive.org scan that shows printed page
  * `page`, or null when there is no scan or no page. archive.org numbers the
  * pages of the file from 0 (`n0` is the first page), and the file page of
  * printed page p is p + page_offset (Wikidata's P8330).
+ *
+ * When no single offset fits the scan (the unnumbered plates of
+ * khatib_scientific_technical), the dictionary has neither column and each
+ * term's `uri` is its page of the scan: that link is exact, so it comes first.
  */
 export function scanPageUrl(
   dict: Pick<Dictionary, 'archive_org_url' | 'page_offset'>,
-  page: number | null
+  { page, uri }: Pick<Term, 'page' | 'uri'>
 ): string | null {
+  if (page !== null && uri && ARCHIVE_PAGE_URL.test(uri)) return uri;
   if (!dict.archive_org_url || dict.page_offset === null || page === null) return null;
   const n = page + dict.page_offset - 1;
   return n < 0 ? dict.archive_org_url : `${dict.archive_org_url}/page/n${n}/mode/1up`;
