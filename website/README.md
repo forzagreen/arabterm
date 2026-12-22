@@ -20,6 +20,7 @@ npm run preview        # serve ./dist/ for verification
 | Path | Purpose |
 |---|---|
 | `src/lib/db.ts` | SQLite reader and legacy-slug map |
+| `src/lib/legacy-slugs.json` | The legacy slugs, also read by `make validate` |
 | `src/layouts/BaseLayout.astro` | RTL Arabic shell, GA tag, header/footer |
 | `src/pages/index.astro` | Home — lists all 53 dictionaries |
 | `src/pages/about.astro` | Project description |
@@ -38,7 +39,7 @@ link.
 
 ## Legacy URLs
 
-The original site used unprefixed slugs (e.g. `/water_engineering/`). These now redirect to the canonical `name_tech` URL (`/at_water_engineering/`). The map lives in `LEGACY_SLUGS` in [src/lib/db.ts](src/lib/db.ts).
+The original site used unprefixed slugs (e.g. `/water_engineering/`). These now redirect to the canonical `name_tech` URL (`/at_water_engineering/`). The list lives in [src/lib/legacy-slugs.json](src/lib/legacy-slugs.json). When a dictionary has taken a legacy slug (`meteorology`), its page is served there instead of the redirect, with a link to the `at_` dictionary.
 
 ## Deployment
 

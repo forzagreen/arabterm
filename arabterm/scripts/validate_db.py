@@ -20,6 +20,9 @@ result depends on the pull request alone. In particular, whether a QID is the
 not shared by two dictionaries. Likewise for the domains: every dictionary must
 have one, but whether they are the ones Wikidata gives it (P921) is the job of
 sync_domains.py, which does read the network and is run by hand.
+
+One file other than the database is read: the website's list of legacy slugs,
+old URLs that a dictionary's own page would take over.
 """
 
 from __future__ import annotations
@@ -35,6 +38,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DB = REPO_ROOT / "arabterm.db"
 BASELINE = Path(__file__).resolve().with_name("validation_baseline.json")
+LEGACY_SLUGS = REPO_ROOT / "website" / "src" / "lib" / "legacy-slugs.json"
 
 QID_RE = re.compile(r"Q[1-9]\d*")
 # A domain's slug goes into URLs (`?domain=…`) and CSS classes as it is.
@@ -165,6 +169,18 @@ def check_page_offset_missing(con: sqlite3.Connection) -> Violations:
     }
 
 
+def check_name_tech_is_legacy_slug(con: sqlite3.Connection) -> Violations:
+    """The page of such a dictionary replaces the redirect of an old URL."""
+    legacy = set(json.loads(LEGACY_SLUGS.read_text(encoding="utf-8")))
+    rows = con.execute("SELECT name_tech FROM dictionary")
+    return {
+        slug: f"name_tech is a legacy URL of the website, which redirects to "
+        f"at_{slug} — pick another slug"
+        for (slug,) in rows
+        if slug in legacy
+    }
+
+
 def check_dictionary_without_domain(con: sqlite3.Connection) -> Violations:
     rows = con.execute(
         """
@@ -257,6 +273,7 @@ def run_checks(
         "dictionary_archive_org_url_invalid": check_archive_org_url_invalid(con),
         "dictionary_page_offset_without_url": check_page_offset_without_url(con),
         "dictionary_page_offset_missing": check_page_offset_missing(con),
+        "dictionary_name_tech_is_legacy_slug": check_name_tech_is_legacy_slug(con),
         "dictionary_without_domain": check_dictionary_without_domain(con),
         "dictionary_domain_orphan": check_dictionary_domain_orphan(con),
         "domain_invalid": check_domain_invalid(con),

@@ -6,6 +6,7 @@ on:
       - 'arabterm.db.gz'
       - 'arabterm/scripts/validate_db.py'
       - 'arabterm/scripts/validation_baseline.json'
+      - 'website/src/lib/legacy-slugs.json'
       - '.github/workflows/validate-db.yml'
   push:
     branches: [main]
