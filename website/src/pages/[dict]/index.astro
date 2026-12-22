@@ -5,6 +5,7 @@ import Pagination from '../../components/Pagination.astro';
 import ToTop from '../../components/ToTop.astro';
 import {
   getAllDictionaries,
+  getDictionary,
   getTermsPage,
   getPageGuides,
   totalPages,
@@ -20,7 +21,11 @@ export function getStaticPaths() {
     params: { dict: d.name_tech },
     props: { kind: 'dict' as const, dict: d },
   }));
-  const redirectPaths = LEGACY_SLUGS.map((slug) => ({
+  // A dictionary that has taken a legacy slug (`meteorology`) wins over the
+  // redirect, or it would have no page: the two would be written to the same
+  // file. Its page then links to where the old URL used to lead.
+  const taken = new Set(dicts.map((d) => d.name_tech));
+  const redirectPaths = LEGACY_SLUGS.filter((slug) => !taken.has(slug)).map((slug) => ({
     params: { dict: slug },
     props: { kind: 'redirect' as const, slug },
   }));
@@ -42,6 +47,7 @@ let detailBase = '';
 let wikidataUrl: string | null = null;
 let description = '';
 let redirectTarget = '';
+let legacyDict: Dictionary | null = null;
 
 if (props.kind === 'redirect') {
   redirectTarget = `${base}${legacyToNameTech(props.slug)}/`;
@@ -53,6 +59,9 @@ if (props.kind === 'redirect') {
   detailBase = `${base}${dict.name_tech}/`;
   wikidataUrl = dict.wikidata_id ? `https://www.wikidata.org/wiki/${dict.wikidata_id}` : null;
   description = `معجم ${dict.name_arabic} — ${dict.term_count} مصطلحًا.`;
+  if (LEGACY_SLUGS.includes(dict.name_tech)) {
+    legacyDict = getDictionary(legacyToNameTech(dict.name_tech));
+  }
 }
 ---
 {props.kind === 'redirect' ? (
@@ -75,6 +84,12 @@ if (props.kind === 'redirect') {
   <BaseLayout title={dict!.name_arabic} description={description}>
     <p class="small muted"><a href={base}>← مُجمَل المعاجم</a></p>
     <h1>{dict!.name_arabic}</h1>
+    {legacyDict && (
+      <p class="small muted">
+        كان هذا الرابط يؤدي في الموقع القديم إلى
+        <a href={`${base}${legacyDict.name_tech}/`}>{legacyDict.name_arabic}</a>.
+      </p>
+    )}
 
     <dl class="meta-grid">
       {dict!.name_english && (

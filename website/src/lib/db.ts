@@ -1,5 +1,6 @@
 import Database from 'better-sqlite3';
 import { resolve } from 'node:path';
+import legacySlugs from './legacy-slugs.json';
 
 // astro is always invoked from website/, so the DB sits one level up.
 const DB_PATH = resolve(process.cwd(), '../arabterm.db');
@@ -345,48 +346,9 @@ export function totalPages(termCount: number, perPage: number = PER_PAGE): numbe
 }
 
 // Legacy unprefixed slugs from the previous Angular site. Every legacy slug
-// maps to `at_<slug>` in the current DB.
-export const LEGACY_SLUGS = [
-  'automotive_engineering',
-  'water_engineering',
-  'renewable_energy',
-  'electrical_engineering',
-  'transport_infrastructure',
-  'textiles_industries',
-  'civil_engineering',
-  'information_tech',
-  'climate_environment',
-  'educational_techniques',
-  'education',
-  'sociology_anthropology',
-  'economics',
-  'commerce_accounting',
-  'law',
-  'mathematics_astronomy',
-  'physics',
-  'chemistry',
-  'geology',
-  'seismology',
-  'meteorology',
-  'oceanology',
-  'petroleum',
-  'biology',
-  'hygienics_human_body',
-  'genetics',
-  'pharmacy',
-  'electronic_warfare',
-  'remote_sensing',
-  'veterinary_medicine',
-  'gross_anatomy',
-  'masonry_carpentry',
-  'printing_electricity',
-  'nutrition_technologies',
-  'information_communication',
-  'philosophy_psychology',
-  'arts_recreation_sports',
-  'language_literature',
-  'geography_history',
-] as const;
+// maps to `at_<slug>` in the current DB. The list is a JSON file because
+// `make validate` reads it too: it fails when a new dictionary takes one.
+export const LEGACY_SLUGS: readonly string[] = legacySlugs;
 
 export function legacyToNameTech(slug: string): string {
   return `at_${slug}`;

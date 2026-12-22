@@ -175,6 +175,9 @@
     "dictionary_without_domain": [],
     "dictionary_domain_orphan": [],
     "domain_invalid": [],
-    "domain_unused": []
+    "domain_unused": [],
+    "dictionary_name_tech_is_legacy_slug": [
+      "meteorology"
+    ]
   }
 }
