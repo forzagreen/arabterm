@@ -162,7 +162,9 @@ function toDictionary(row: DictionaryRow): Dictionary {
   };
 }
 
-const ARCHIVE_PAGE_URL = /^https:\/\/archive\.org\/details\/.+\/page\/n\d+(\/|$)/;
+// A page of an archive.org scan, or of a PDF (`….pdf#page=12`).
+const SCAN_PAGE_URL =
+  /^https:\/\/archive\.org\/details\/.+\/page\/n\d+(\/|$)|^https?:\/\/.+\.pdf#page=\d+$/;
 
 /**
  * The page of the dictionary's archive.org scan that shows printed page
@@ -173,12 +175,14 @@ const ARCHIVE_PAGE_URL = /^https:\/\/archive\.org\/details\/.+\/page\/n\d+(\/|$)
  * When no single offset fits the scan (the unnumbered plates of
  * khatib_scientific_technical), the dictionary has neither column and each
  * term's `uri` is its page of the scan: that link is exact, so it comes first.
+ * Likewise when the dictionary is a PDF on its publisher's site, and each
+ * term's `uri` is its page there (damascus_quality, citra_ict).
  */
 export function scanPageUrl(
   dict: Pick<Dictionary, 'archive_org_url' | 'page_offset'>,
   { page, uri }: Pick<Term, 'page' | 'uri'>
 ): string | null {
-  if (page !== null && uri && ARCHIVE_PAGE_URL.test(uri)) return uri;
+  if (page !== null && uri && SCAN_PAGE_URL.test(uri)) return uri;
   if (!dict.archive_org_url || dict.page_offset === null || page === null) return null;
   const n = page + dict.page_offset - 1;
   return n < 0 ? dict.archive_org_url : `${dict.archive_org_url}/page/n${n}/mode/1up`;
