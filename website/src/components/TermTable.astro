@@ -5,7 +5,7 @@ interface Props {
   terms: Term[];
   startIndex: number; // 1-based index of first row on this page
   cols: TermColumns;
-  // Page numbers link to the dictionary's archive.org scan, when it has one.
+  // Page numbers link to the dictionary's scan or PDF, when it has one.
   scan: Pick<Dictionary, 'archive_org_url' | 'page_offset'>;
 }
 
@@ -37,7 +37,7 @@ const { terms, startIndex, cols, scan } = Astro.props;
             {cols.page && (
               <td class="page">
                 {pageUrl ? (
-                  <a href={pageUrl} target="_blank" rel="noopener" title="الصفحة في النسخة المصوّرة (archive.org)">{t.page}</a>
+                  <a href={pageUrl} target="_blank" rel="noopener" title="الصفحة في النسخة المصوّرة">{t.page}</a>
                 ) : (t.page ?? '')}
               </td>
             )}
