@@ -247,7 +247,7 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | المعجم الموحد لمصطلحات الاقتصاد (2000) | Economics<br />Economie | Economics | 2036 | [Q115944244](https://www.wikidata.org/wiki/Q115944244) |
 | مسرد علم الاجتماع والأنثروبولوجيا (الألكسو) | Sociology and Anthropology (ALECSO)<br />Sociologie et Anthropologie (ALECSO) | Sociology | 1261 | [Q141104938](https://www.wikidata.org/wiki/Q141104938) |
 | مسرد التربية (الألكسو) | Education (ALECSO) | Education | 2988 | [Q141104933](https://www.wikidata.org/wiki/Q141104933) |
-| المعجم الموحد لمصطلحات التقنيات التربوية (1999) | Educational and Computer Techniques<br />Techniques Pédagogiques et Informatiques | Education | 1524 | [Q116036314](https://www.wikidata.org/wiki/Q116036314) |
+| المعجم الموحد لمصطلحات الفنون التشكيلية (1999) | Plastic Arts<br />Arts Plastiques | Arts | 1524 | [Q116069621](https://www.wikidata.org/wiki/Q116069621) |
 | مسرد المناخ والبيئة وإدارة النفايات الصلبة (الألكسو) | Climate, Environment and Solid Waste management (ALECSO)<br />Climat, l’Environment, et la Gestion des déchets solides (ALECSO) | Geology | 7040 | [Q141104932](https://www.wikidata.org/wiki/Q141104932) |
 | المعجم الموحد لمصطلحات تقانة (تكنولوجيا) المعلومات (2011) | Information and Communication<br />Technologie de l’Information | Computing | 1369 | [Q111267300](https://www.wikidata.org/wiki/Q111267300) |
 | المعجم الموحد لمصطلحات الهندسة المدنية (2012) | Civil Engineering<br />Génie Civil | Engineering | 3943 | [Q116255030](https://www.wikidata.org/wiki/Q116255030) |

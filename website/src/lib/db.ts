@@ -346,10 +346,21 @@ export function totalPages(termCount: number, perPage: number = PER_PAGE): numbe
 }
 
 // Legacy unprefixed slugs from the previous Angular site. Every legacy slug
-// maps to `at_<slug>` in the current DB. The list is a JSON file because
+// maps to `at_<slug>` in the current DB, unless that dictionary was renamed
+// since (see RENAMED_SLUGS). The list is a JSON file because
 // `make validate` reads it too: it fails when a new dictionary takes one.
 export const LEGACY_SLUGS: readonly string[] = legacySlugs;
 
+// Dictionaries whose slug changed after their page was published: old slug →
+// current one. The old URL redirects to the new page, and a legacy slug that
+// leads to the old one goes straight to the new one. Never remove an entry.
+export const RENAMED_SLUGS: Readonly<Record<string, string>> = {
+  // arabterm.org titles category 644 "Educational and Computer Techniques",
+  // but its terms are those of the plastic arts dictionary (1999).
+  at_educational_techniques: 'plastic_arts',
+};
+
 export function legacyToNameTech(slug: string): string {
-  return `at_${slug}`;
+  const nameTech = `at_${slug}`;
+  return RENAMED_SLUGS[nameTech] ?? nameTech;
 }

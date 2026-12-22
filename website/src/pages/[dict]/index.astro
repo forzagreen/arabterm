@@ -11,6 +11,7 @@ import {
   totalPages,
   PER_PAGE,
   LEGACY_SLUGS,
+  RENAMED_SLUGS,
   legacyToNameTech,
   type Dictionary,
 } from '../../lib/db';
@@ -25,16 +26,20 @@ export function getStaticPaths() {
   // redirect, or it would have no page: the two would be written to the same
   // file. Its page then links to where the old URL used to lead.
   const taken = new Set(dicts.map((d) => d.name_tech));
-  const redirectPaths = LEGACY_SLUGS.filter((slug) => !taken.has(slug)).map((slug) => ({
+  const redirects = [
+    ...LEGACY_SLUGS.map((slug) => ({ slug, target: legacyToNameTech(slug) })),
+    ...Object.entries(RENAMED_SLUGS).map(([slug, target]) => ({ slug, target })),
+  ];
+  const redirectPaths = redirects.filter(({ slug }) => !taken.has(slug)).map(({ slug, target }) => ({
     params: { dict: slug },
-    props: { kind: 'redirect' as const, slug },
+    props: { kind: 'redirect' as const, target },
   }));
   return [...dictPaths, ...redirectPaths];
 }
 
 type Props =
   | { kind: 'dict'; dict: Dictionary }
-  | { kind: 'redirect'; slug: string };
+  | { kind: 'redirect'; target: string };
 
 const props = Astro.props as Props;
 const base = import.meta.env.BASE_URL;
@@ -50,7 +55,7 @@ let redirectTarget = '';
 let legacyDict: Dictionary | null = null;
 
 if (props.kind === 'redirect') {
-  redirectTarget = `${base}${legacyToNameTech(props.slug)}/`;
+  redirectTarget = `${base}${props.target}/`;
 } else {
   dict = props.dict;
   total = totalPages(dict.term_count, PER_PAGE);
