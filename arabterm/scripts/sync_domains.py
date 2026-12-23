@@ -15,13 +15,13 @@ can choose, so it is never added silently: the script lists it with its
 Wikidata labels and stops. Run it again with the names:
 
     python3 arabterm/scripts/sync_domains.py --apply \\
-        --domain Q25261 meteorology "أرصاد جوية" "Meteorology" "Météorologie"
+        --domain Q142874017 veterinary "طب بيطري" "Veterinary medicine" "Médecine vétérinaire"
 
 Or, when the value is not to become a domain (Wikidata keeps it, arabterm does
 not show it), put it on the ignore list, ignored_domains.json next to this
 script:
 
-    python3 arabterm/scripts/sync_domains.py --ignore Q81844856 forestry "why"
+    python3 arabterm/scripts/sync_domains.py --ignore Q55758901 "dictionary of the Arabic language" "why"
 
 An ignored value is dropped from every dictionary's P921 before the comparison;
 a dictionary left with none is treated as one without P921. The review app
