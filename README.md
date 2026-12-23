@@ -135,12 +135,12 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | معجم مصطلحات الملكية الفكرية (مجمع دمشق، 2022) | Dictionary of Intellectual Property Terms (Arab Academy of Damascus, 2022)<br />Dictionnaire des termes de la propriété intellectuelle (Académie de langue arabe de Damas, 2022) | Law | 153 | [Q117293944](https://www.wikidata.org/wiki/Q117293944) |
 | معجم مصطلحات علم القياس (مجمع دمشق، 2022) | Dictionary of Metrology Terms (Arab Academy of Damascus, 2022)<br />Dictionnaire des termes de métrologie (Académie de langue arabe de Damas, 2022) | Science | 220 | [Q117293939](https://www.wikidata.org/wiki/Q117293939) |
 | معجم مصطلحات أنظمة إدارة الجودة (مجمع دمشق، 2022) | Dictionary of Quality Management Systems Terms (Arab Academy of Damascus, 2022)<br />Dictionnaire des termes des systèmes de management de la qualité (Académie de langue arabe de Damas, 2022) | Economics | 144 | [Q117293921](https://www.wikidata.org/wiki/Q117293921) |
-| معجم المصطلحات الحراجية (مجمع دمشق، 1962) | Vocabulary of Forestry Terms (Arab Academy of Damascus, 1962)<br />Vocabulaire des termes forestiers (Académie de langue arabe de Damas, 1962) | Biology | 1056 | [Q130361102](https://www.wikidata.org/wiki/Q130361102) |
+| معجم المصطلحات الحراجية (مجمع دمشق، 1962) | Vocabulary of Forestry Terms (Arab Academy of Damascus, 1962)<br />Vocabulaire des termes forestiers (Académie de langue arabe de Damas, 1962) | Biology, Forestry | 1056 | [Q130361102](https://www.wikidata.org/wiki/Q130361102) |
 | معجم مصطلحات الهندسة الكهربائية (الأهرام، 1975) | Technical Dictionary: Electrical Engineering (Al-Ahram, 1975)<br />Dictionnaire technique : électrotechnique (Al-Ahram, 1975) | Engineering | 1274 | [Q116727558](https://www.wikidata.org/wiki/Q116727558) |
 | قاموس مصطلحات الصناعة الصيدلانية (المجلس الأعلى، 2025) | Dictionary of Pharmaceutical Industry Terms (High Council, 2025)<br />Dictionnaire des termes de l'industrie pharmaceutique (Haut Conseil, 2025) | Pharmacy | 5610 | [Q141985547](https://www.wikidata.org/wiki/Q141985547) |
 | مصطلحات علمية في الأسماك (المجمع العلمي، 2002) | Scientific Terms in Fish and Fisheries (Iraqi Academy of Sciences, 2002)<br />Termes scientifiques sur les poissons et la pêche (Académie irakienne des sciences, 2002) | Biology | 1106 | [Q132146654](https://www.wikidata.org/wiki/Q132146654) |
 | معجم المصطلحات التكنولوجية الأساسية (الأهرام، 1973) | Basic Technical Dictionary (Al-Ahram, 1973)<br />Dictionnaire technique de base (Al-Ahram, 1973) | Engineering | 1405 | [Q116762262](https://www.wikidata.org/wiki/Q116762262) |
-| مصطلحات علمية في الأنواء الجوية (المجمع العلمي، 1999) | Scientific Terms in Meteorology (Iraqi Academy of Sciences, 1999)<br />Termes scientifiques en météorologie (Académie irakienne des sciences, 1999) | Geology | 380 | [Q132146673](https://www.wikidata.org/wiki/Q132146673) |
+| مصطلحات علمية في الأنواء الجوية (المجمع العلمي، 1999) | Scientific Terms in Meteorology (Iraqi Academy of Sciences, 1999)<br />Termes scientifiques en météorologie (Académie irakienne des sciences, 1999) | Meteorology | 380 | [Q132146673](https://www.wikidata.org/wiki/Q132146673) |
 | معجم المصطلحات اللغوية (دار العلم، 1990) | Dictionary of Linguistic Terms (Dar El-Ilm, 1990)<br />Dictionnaire des termes linguistiques (Dar El-Ilm, 1990) | Linguistics | 8326 | [Q112231927](https://www.wikidata.org/wiki/Q112231927) |
 | لائحة معجم مصطلحات وتعريفات الاتصالات وتقنية المعلومات (الهيئة العامة، 2024) | ICT Terms and Definitions Dictionary Bylaw (CITRA, 2024)<br />Règlement du dictionnaire des termes et définitions des TIC (CITRA, 2024) | Computing | 526 | [Q142391516](https://www.wikidata.org/wiki/Q142391516) |
 | قاعدة مصطلحات صندوق النقد الدولي | IMF Termbase<br />Base terminologique du FMI | Economics | 17836 | [Q142413196](https://www.wikidata.org/wiki/Q142413196) |
@@ -230,7 +230,7 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | المعجم الموحد للمصطلحات المهنية والتقنية ج. 1: طباعة - كهرباء (1996) | Printing - Electricity<br />Imprimerie - Electricité | Engineering | 2838 | [Q115776451](https://www.wikidata.org/wiki/Q115776451) |
 | المعجم الموحد للمصطلحات المهنية والتقنية ج. 2: بناء - تجارة (1999) | Masonry - Carpentry<br />Maçonnerie - Charpenterie | Engineering, Economics | 3731 | [Q115776448](https://www.wikidata.org/wiki/Q115776448) |
 | المعجم الموحد لمصطلحات علم التشريح العياني (2015) | Gross Anatomy<br />Anatomie Macroscopique | Medicine | 5779 | [Q116262180](https://www.wikidata.org/wiki/Q116262180) |
-| المعجم الموحد لمصطلحات الطب البيطري (2010) | Veterinary Medicine<br />Médecine Vétérinaire | Medicine, Biology | 2741 | [Q116213330](https://www.wikidata.org/wiki/Q116213330) |
+| المعجم الموحد لمصطلحات الطب البيطري (2010) | Veterinary Medicine<br />Médecine Vétérinaire | Medicine, Veterinary medicine | 2741 | [Q116213330](https://www.wikidata.org/wiki/Q116213330) |
 | المعجم الموحد لمصطلحات الاستشعار عن بعد (2000) | Remote Sensing<br />Télédétection | Engineering, Military | 1196 | [Q116167591](https://www.wikidata.org/wiki/Q116167591) |
 | المعجم الموحد لمصطلحات الحرب الإلكترونية (2004) | Electronic Warfare<br />Guerre éléctronique | Engineering, Military | 1021 | [Q116186852](https://www.wikidata.org/wiki/Q116186852) |
 | المعجم الموحد لمصطلحات علم الصيدلة (2009) | Pharmacy<br />Pharmacie | Medicine, Chemistry | 3686 | [Q116203617](https://www.wikidata.org/wiki/Q116203617) |
@@ -239,7 +239,7 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | المعجم الموحد لمصطلحات علم الأحياء (1993) | Biology<br />Biologie | Biology | 6561 | [Q114972534](https://www.wikidata.org/wiki/Q114972534) |
 | المعجم الموحد لمصطلحات النفط (1999) | Petroleum<br />Pétrole | Engineering | 6089 | [Q115957618](https://www.wikidata.org/wiki/Q115957618) |
 | المعجم الموحد لمصطلحات علوم البحار (2000) | Oceanology<br />Océanographie | Biology | 3913 | [Q116174633](https://www.wikidata.org/wiki/Q116174633) |
-| المعجم الموحد لمصطلحات الأرصاد الجوية (1999) | Meteorology<br />Météorologie | Geology | 2031 | [Q116153637](https://www.wikidata.org/wiki/Q116153637) |
+| المعجم الموحد لمصطلحات الأرصاد الجوية (1999) | Meteorology<br />Météorologie | Meteorology | 2031 | [Q116153637](https://www.wikidata.org/wiki/Q116153637) |
 | مسرد علوم الزلازل (الألكسو) | Seismology (ALECSO)<br />Séismologie (ALECSO) | Geology | 4722 | [Q141105349](https://www.wikidata.org/wiki/Q141105349) |
 | المعجم الموحد لمصطلحات الجيولوجيا (2000) | Geology<br />Géologie | Geology | 4623 | [Q115944157](https://www.wikidata.org/wiki/Q115944157) |
 | المعجم الموحد لمصطلحات الكيمياء (1992) | Chemistry<br />Chimie | Chemistry | 4532 | [Q114804479](https://www.wikidata.org/wiki/Q114804479) |
@@ -258,7 +258,7 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | مسرد النقل والبنية التحتية (الألكسو) | Transport and Infrastructure (ALECSO)<br />Transport et Infrastructure (ALECSO) | Engineering | 5558 | [Q141215921](https://www.wikidata.org/wiki/Q141215921) |
 | مسرد الهندسة الكهربائية (الألكسو) | Electrical Engineering (ALECSO)<br />Génie Electrique (ALECSO) | Engineering | 2569 | [Q141104934](https://www.wikidata.org/wiki/Q141104934) |
 | مسرد الطاقات المتجددة (الألكسو) | Renewable Energy (ALECSO)<br />Energies Renouvelables (ALECSO) | Engineering | 7289 | [Q141105348](https://www.wikidata.org/wiki/Q141105348) |
-| مسرد هندسة المياه (الألكسو) | Water Engineering (ALECSO)<br />Technologie de l’eau (ALECSO) | Engineering, Geology | 8644 | [Q141137252](https://www.wikidata.org/wiki/Q141137252) |
+| مسرد هندسة المياه (الألكسو) | Water Engineering (ALECSO)<br />Technologie de l’eau (ALECSO) | Hydrology | 8644 | [Q141137252](https://www.wikidata.org/wiki/Q141137252) |
 | مسرد هندسة وتكنولوجيا السيارات (الألكسو) | Automotive Engineering (ALECSO)<br />Technique automobile (ALECSO) | Engineering | 4605 | [Q141104931](https://www.wikidata.org/wiki/Q141104931) |
 <!-- DICTIONARIES_TABLE_END -->
 
