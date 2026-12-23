@@ -230,7 +230,7 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | المعجم الموحد للمصطلحات المهنية والتقنية ج. 1: طباعة - كهرباء (1996) | Printing - Electricity<br />Imprimerie - Electricité | Engineering | 2838 | [Q115776451](https://www.wikidata.org/wiki/Q115776451) |
 | المعجم الموحد للمصطلحات المهنية والتقنية ج. 2: بناء - تجارة (1999) | Masonry - Carpentry<br />Maçonnerie - Charpenterie | Engineering, Economics | 3731 | [Q115776448](https://www.wikidata.org/wiki/Q115776448) |
 | المعجم الموحد لمصطلحات علم التشريح العياني (2015) | Gross Anatomy<br />Anatomie Macroscopique | Medicine | 5779 | [Q116262180](https://www.wikidata.org/wiki/Q116262180) |
-| المعجم الموحد لمصطلحات الطب البيطري (2010) | Veterinary Medicine<br />Médecine Vétérinaire | Medicine, Biology | 2741 | [Q116213330](https://www.wikidata.org/wiki/Q116213330) |
+| المعجم الموحد لمصطلحات الطب البيطري (2010) | Veterinary Medicine<br />Médecine Vétérinaire | Medicine, Veterinary medicine | 2741 | [Q116213330](https://www.wikidata.org/wiki/Q116213330) |
 | المعجم الموحد لمصطلحات الاستشعار عن بعد (2000) | Remote Sensing<br />Télédétection | Engineering, Military | 1196 | [Q116167591](https://www.wikidata.org/wiki/Q116167591) |
 | المعجم الموحد لمصطلحات الحرب الإلكترونية (2004) | Electronic Warfare<br />Guerre éléctronique | Engineering, Military | 1021 | [Q116186852](https://www.wikidata.org/wiki/Q116186852) |
 | المعجم الموحد لمصطلحات علم الصيدلة (2009) | Pharmacy<br />Pharmacie | Medicine, Chemistry | 3686 | [Q116203617](https://www.wikidata.org/wiki/Q116203617) |
@@ -258,7 +258,7 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | مسرد النقل والبنية التحتية (الألكسو) | Transport and Infrastructure (ALECSO)<br />Transport et Infrastructure (ALECSO) | Engineering | 5558 | [Q141215921](https://www.wikidata.org/wiki/Q141215921) |
 | مسرد الهندسة الكهربائية (الألكسو) | Electrical Engineering (ALECSO)<br />Génie Electrique (ALECSO) | Engineering | 2569 | [Q141104934](https://www.wikidata.org/wiki/Q141104934) |
 | مسرد الطاقات المتجددة (الألكسو) | Renewable Energy (ALECSO)<br />Energies Renouvelables (ALECSO) | Engineering | 7289 | [Q141105348](https://www.wikidata.org/wiki/Q141105348) |
-| مسرد هندسة المياه (الألكسو) | Water Engineering (ALECSO)<br />Technologie de l’eau (ALECSO) | Engineering, Geology | 8644 | [Q141137252](https://www.wikidata.org/wiki/Q141137252) |
+| مسرد هندسة المياه (الألكسو) | Water Engineering (ALECSO)<br />Technologie de l’eau (ALECSO) | Hydrology | 8644 | [Q141137252](https://www.wikidata.org/wiki/Q141137252) |
 | مسرد هندسة وتكنولوجيا السيارات (الألكسو) | Automotive Engineering (ALECSO)<br />Technique automobile (ALECSO) | Engineering | 4605 | [Q141104931](https://www.wikidata.org/wiki/Q141104931) |
 <!-- DICTIONARIES_TABLE_END -->
 

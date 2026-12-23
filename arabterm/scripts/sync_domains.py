@@ -15,7 +15,7 @@ can choose, so it is never added silently: the script lists it with its
 Wikidata labels and stops. Run it again with the names:
 
     python3 arabterm/scripts/sync_domains.py --apply \\
-        --domain Q142874017 veterinary "طب بيطري" "Veterinary medicine" "Médecine vétérinaire"
+        --domain Q59772185 statistics "إحصاء" "Statistics" "Statistique"
 
 Or, when the value is not to become a domain (Wikidata keeps it, arabterm does
 not show it), put it on the ignore list, ignored_domains.json next to this
