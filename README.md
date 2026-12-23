@@ -221,7 +221,7 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | المعجم الطبي الموحد (2009) | The Unified Medical Dictionary<br />Le dictionnaire médical unifié | Medicine | 132975 | [Q113466993](https://www.wikidata.org/wiki/Q113466993) |
 | معجم مصطلحات المعلوماتية (2000) | Dictionary of Information Technology Terms | Computing | 7031 | [Q108408025](https://www.wikidata.org/wiki/Q108408025) |
 | موسوعة الكهرباء (IEC 60050) | Electropedia | Engineering | 20611 | [Q1667710](https://www.wikidata.org/wiki/Q1667710) |
-| مسرد الجغرافيا والتاريخ (الألكسو) | Geography and History (ALECSO)<br />Géographie et Histoire (ALECSO) | Sociology, Geology | 5724 | [Q141044804](https://www.wikidata.org/wiki/Q141044804) |
+| مسرد الجغرافيا والتاريخ (الألكسو) | Geography and History (ALECSO)<br />Géographie et Histoire (ALECSO) | Geography, History | 5724 | [Q141044804](https://www.wikidata.org/wiki/Q141044804) |
 | مسرد اللغة والأدب (الألكسو) | Language and Literature (ALECSO)<br />Langue et Littérature (ALECSO) | Literature | 1494 | [Q141505412](https://www.wikidata.org/wiki/Q141505412) |
 | مسرد الفن، التسلية والرياضة (الألكسو) | Arts, Recreation and Sports (ALECSO)<br />Art, Divertissement et sports (ALECSO) | Arts | 5269 | [Q141104930](https://www.wikidata.org/wiki/Q141104930) |
 | مسرد الفلسفة وعلم النفس (الألكسو) | Philosophy and Psychology (ALECSO)<br />Philosophie et Psychologie (ALECSO) | Philosophy | 1350 | [Q141104937](https://www.wikidata.org/wiki/Q141104937) |
@@ -238,7 +238,7 @@ The dataset card describes the columns and lists the dictionaries and their doma
 | المعجم الموحد لمصطلحات علم الصحة وجسم الانسان (1992) | Hygienics and Human Body<br />Santé et Corps Humain | Medicine | 2134 | [Q113574525](https://www.wikidata.org/wiki/Q113574525) |
 | المعجم الموحد لمصطلحات علم الأحياء (1993) | Biology<br />Biologie | Biology | 6561 | [Q114972534](https://www.wikidata.org/wiki/Q114972534) |
 | المعجم الموحد لمصطلحات النفط (1999) | Petroleum<br />Pétrole | Engineering | 6089 | [Q115957618](https://www.wikidata.org/wiki/Q115957618) |
-| المعجم الموحد لمصطلحات علوم البحار (2000) | Oceanology<br />Océanographie | Biology | 3913 | [Q116174633](https://www.wikidata.org/wiki/Q116174633) |
+| المعجم الموحد لمصطلحات علوم البحار (2000) | Oceanology<br />Océanographie | Biology, Oceanography | 3913 | [Q116174633](https://www.wikidata.org/wiki/Q116174633) |
 | المعجم الموحد لمصطلحات الأرصاد الجوية (1999) | Meteorology<br />Météorologie | Meteorology | 2031 | [Q116153637](https://www.wikidata.org/wiki/Q116153637) |
 | مسرد علوم الزلازل (الألكسو) | Seismology (ALECSO)<br />Séismologie (ALECSO) | Geology | 4722 | [Q141105349](https://www.wikidata.org/wiki/Q141105349) |
 | المعجم الموحد لمصطلحات الجيولوجيا (2000) | Geology<br />Géologie | Geology | 4623 | [Q115944157](https://www.wikidata.org/wiki/Q115944157) |
