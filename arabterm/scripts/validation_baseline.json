@@ -1,5 +1,8 @@
 {
   "exempt": {
+    "term_missing_english": [
+      "archaeology"
+    ],
     "term_missing_arabic": [
       "al_mawrid_al_hadeeth"
     ]
